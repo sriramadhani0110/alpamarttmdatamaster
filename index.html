@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d71920">
+  <title>ALPAMART TRIMULIA - DATA MASTER</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>ALPAMART TRIMULIA</h1>
+  <p>DATA MASTER MANAGEMENT</p>
+</header>
+
+<nav>
+  <button onclick="showPage('dashboard')">Dashboard</button>
+  <button onclick="showPage('produk')">Data Produk</button>
+  <button onclick="showPage('gambar')">Gambar Produk</button>
+</nav>
+
+<main>
+  <section id="dashboard" class="page">
+    <h2>DATA MASTER</h2>
+    <p>Selamat datang di sistem pengelolaan ALPAMART TRIMULIA.</p>
+    <div class="panel">
+      <h3>Jumlah Produk</h3>
+      <p id="jumlah">0</p>
+    </div>
+  </section>
+
+  <section id="produk" class="page" hidden>
+    <h2>Tambah Produk</h2>
+    <input id="nama" placeholder="Nama produk">
+    <input id="harga" type="number" placeholder="Harga produk">
+    <button onclick="tambahProduk()">Tambah Produk</button>
+    <div id="daftar"></div>
+  </section>
+
+  <section id="gambar" class="page" hidden>
+    <h2>Gambar Produk</h2>
+    <input type="file" id="foto" accept="image/*">
+    <p>Fitur penyimpanan gambar online akan dihubungkan ke Supabase.</p>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
